@@ -1,0 +1,14 @@
+streamlit
+pandas
+requests
+crewai
+langchain-openai
+langchain-evaluation  # Or langchain-community
+python-dotenv
+litellm[proxy]
+groq
+uvicorn
+numpy
+litellm
+fastapi
+gdown
